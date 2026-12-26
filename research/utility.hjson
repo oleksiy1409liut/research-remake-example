@@ -1,0 +1,11 @@
+[
+  {
+    name: better-laboratory
+    title: Better Laboratory
+    unlocks: ["better-lab"]
+    parents: ["assembler-1"]
+    cost: ["research-card-1/100"]
+    time: 120
+    icon: research-lab
+  }
+]
