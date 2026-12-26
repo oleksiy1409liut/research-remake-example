@@ -1,0 +1,11 @@
+[
+  {
+    name: coal-power
+    title: Coal Power
+    unlocks: ["combustion-generator", "power-node", "battery", "item:coal"]
+    parents: ["basic-drilling"]
+    cost: ["copper/100", "lead/100"]
+    time: 30
+    icon: combustion-generator
+  }
+]
