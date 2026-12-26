@@ -1,0 +1,13 @@
+{
+type: material
+name: Red Circuit
+description: The second circuit youve made, used in more advanced and specific electornic things, direct upgrade to red circuits.
+cost: 2.5
+color: ffcd66
+research: assembler-mk1
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}

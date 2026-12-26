@@ -1,0 +1,4 @@
+type: OreBlock
+name: Aluminium
+itemDrop: aluminium
+variants: 3
