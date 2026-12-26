@@ -1,11 +1,11 @@
 name: "ok"
 description: 
 ''' 
-example
+example, needs research labs
 '''
 author: "olek"
 minGameVersion: 160
 version: "idk"
-displayName: "multicrafter test"
+displayName: "research remake example"
 subtitle: "idk what to say here"
-dependencies: ["multicrafter, research-labs"]
+dependencies: ["multicrafter"]
