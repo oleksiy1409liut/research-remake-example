@@ -1,0 +1,15 @@
+{
+  type: ResearchLab
+  name: Better Lab
+  description: Tier 2 laboratory.
+  size: 2
+  requirements: ["graphite/60", "lead/60"]
+  category: effect
+  speed: 2
+  tier: 2
+  itemRate: 25
+  useCore: false
+  alwaysUnlocked: false
+  trees: ["bundles"]
+  itemCapacity: 60
+}
