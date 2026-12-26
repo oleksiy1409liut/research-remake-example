@@ -13,7 +13,7 @@ jsonRecipes: [
     {
         name: circuit-mk1
         input: {
-            items: ["copper/2", "aluminium/1", "silicon/1"]
+            items: ["copper/2", "lead/1", "silicon/1"]
             liquids: []
             power: 1
         }
@@ -39,7 +39,7 @@ jsonRecipes: [
     {
         name: circuit-mk2
         input: {
-            items: ["green-circuit/1", "silicon/1", "sulfur/2"]
+            items: ["green-circuit/1", "silicon/1", "coal/2"]
             liquids: []
             power: 3
         }
@@ -52,5 +52,5 @@ jsonRecipes: [
 ]
 
 # Back to the default game variables
-requirements: ["copper/75", "lead/45", "graphite/15", "clay-brick/10", "aluminium/15", "silicon/25"]
+requirements: ["copper/75", "lead/45", "graphite/15", "silicon/25"]
 category: "crafting"
