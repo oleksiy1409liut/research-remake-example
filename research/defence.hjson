@@ -1,0 +1,11 @@
+[
+  {
+    name: defence-2
+    title: Defence 2
+    unlocks: ["salvo", "hail", "titanium-wall", "mender", "scatter"]
+    parents: ["titanium-age"]
+    cost: ["research-card-1/50"]
+    time: 120
+    icon: status-fast
+  }
+]
