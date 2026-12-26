@@ -1,11 +1,11 @@
-name: "projectc"
+name: "ok"
 description: 
 ''' 
-currently mod for testing multicrafter lib but may be expandede into something bigger
+example
 '''
-author: "Auvathia team's creator"
-minGameVersion: 146
+author: "olek"
+minGameVersion: 160
 version: "idk"
 displayName: "multicrafter test"
 subtitle: "idk what to say here"
-dependencies: ["multicrafter, pollution"]
+dependencies: ["multicrafter, research-labs"]
