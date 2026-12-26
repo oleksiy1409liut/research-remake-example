@@ -13,12 +13,12 @@ jsonRecipes: [
     {
         name: circuit-mk1
         input: {
-            items: ["copper/2", "projectc-aluminium/1", "silicon/1"]
+            items: ["copper/2", "aluminium/1", "silicon/1"]
             liquids: []
             power: 1
         }
         output: {
-            items: ["projectc-green-circuit/1"]
+            items: ["green-circuit/1"]
         }
         craftTime: 170  # = 2 seconds
         unlocked: true
@@ -39,12 +39,12 @@ jsonRecipes: [
     {
         name: circuit-mk2
         input: {
-            items: ["projectc-green-circuit/1", "silicon/1", "projectc-sulfur/2"]
+            items: ["green-circuit/1", "silicon/1", "sulfur/2"]
             liquids: []
             power: 3
         }
         output: {
-            items: ["projectc-red-circuit/1"]
+            items: ["red-circuit/1"]
         }
         craftTime: 220  # = 4 seconds
         unlocked: true
