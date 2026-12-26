@@ -41,7 +41,7 @@
     description: Unlock the assembler MK1 and produce research cards.
     unlocks: ["assembler-mk1/research-card1", "item:research-card-1", "assembler-mk1/circuit-mk1"]
     parents: ["silicon-production"]
-    icon: graphite-press
+    icon: assembler-mk1
     time: 120
   }
 ]
