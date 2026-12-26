@@ -24,6 +24,19 @@ jsonRecipes: [
         unlocked: true
     }
     {
+        name: research-card1
+        input: {
+            items: ["copper/2", "lead/1"]
+            liquids: []
+            power: 1
+        }
+        output: {
+            items: ["research-card-1/1"]
+        }
+        craftTime: 120  # = 2 seconds
+        unlocked: false
+    }
+    {
         name: circuit-mk2
         input: {
             items: ["projectc-green-circuit/1", "silicon/1", "projectc-sulfur/2"]
