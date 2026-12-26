@@ -1,0 +1,38 @@
+[
+  {
+    name: titanium-age
+    title: Titanium Age
+    unlocks: ["item:titanium", "pneumatic-drill", "titanium-conveyor"]
+    parents: ["basic-drilling"]
+    cost: ["graphite/200", "silicon/150"]
+    time: 120
+  }
+  {
+    name: coolants
+    title: Coolants
+    unlocks: ["liquid:cryofluid"]
+    parents: ["titanium-age"]
+    icon: cryofluid
+    time: 45
+  }
+  {
+    name: silicon-production
+    title: Silicon Production
+    description: Manufacture silicon.
+    unlocks: ["silicon-smelter", "item:silicon"]
+    parents: ["basic-drilling"]
+    icon: silicon-smelter
+    time: 30
+    cost: ["graphite/100"]
+  }
+  {
+    name: silicon-production
+    title: Graphite Pressing
+    description: Manufacture graphite.
+    unlocks: ["graphite-press", "item:graphite"]
+    parents: ["basic-drilling"]
+    icon: graphite-press
+    time: 20
+    cost: ["lead/200"]
+  }
+]
