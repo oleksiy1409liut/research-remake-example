@@ -1,0 +1,13 @@
+{
+type: material
+name: Research Card 1
+description: for the mod
+cost: 1
+color: ffffff
+alwaysUnlocked: true
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
