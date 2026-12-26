@@ -43,5 +43,5 @@ jsonRecipes: [
 ]
 
 # Back to the default game variables
-requirements: ["copper/45", "lead/25", "graphite/15", "projectc-clay-brick/15", "aluminium/10", "silicon/25"]
+requirements: ["copper/45", "lead/25", "graphite/15", "clay-brick/15", "aluminium/10", "silicon/25"]
 category: "crafting"
