@@ -1,0 +1,13 @@
+{
+  type: ResearchLab
+  name: Beryllium Lab
+  description: "A research lab built from beryllium, for Erekir."
+  size: 2
+  requirements: ["beryllium/60"]
+  category: effect
+  alwaysUnlocked: true
+  tier: 1
+  speed: 1
+  itemRate: 10
+  itemCapacity: 50
+}

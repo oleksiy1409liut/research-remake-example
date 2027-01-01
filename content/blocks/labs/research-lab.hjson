@@ -1,0 +1,13 @@
+{
+  type: ResearchLab
+  name: Research Lab
+  description: "Performs research. Tap it and open the tree. Takes items from conveyors and from the core."
+  size: 2
+  requirements: ["copper/40", "lead/25"]
+  category: effect
+  alwaysUnlocked: true
+  tier: 1
+  speed: 1
+  itemRate: 10
+  itemCapacity: 50
+}

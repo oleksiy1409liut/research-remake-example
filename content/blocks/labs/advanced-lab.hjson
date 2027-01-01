@@ -1,0 +1,15 @@
+{
+  type: ResearchLab
+  name: Advanced Lab
+  description: "A faster tier 2 lab. Needs power."
+  size: 3
+  requirements: ["copper/120", "lead/100", "silicon/80", "graphite/60"]
+  category: effect
+  tier: 2
+  speed: 3
+  itemRate: 30
+  itemCapacity: 100
+  consumes: {
+    power: 3
+  }
+}
